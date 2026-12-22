@@ -9,6 +9,6 @@
     "lan": null
   },
   "note": "No published host answered at the last check, so this file names none: the site reads the published archive (data/messages.json) instead of waiting on a dead address. Addresses are kept in `candidates`.",
-  "checked": "2026-12-22T01:01:23Z",
+  "checked": "2026-12-22T07:33:48Z",
   "checkedBy": "liveness workflow (.github/workflows/liveness.yml)"
 }
